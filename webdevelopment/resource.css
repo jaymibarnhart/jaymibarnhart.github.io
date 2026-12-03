@@ -267,3 +267,15 @@ footer {
         margin-left: 10px;
     }
 }
+.footer-icon-sm {
+    width: 30px !important;
+    height: 30px !important;
+    vertical-align: middle;
+    margin: 0 4px;
+    transition: transform 0.3s ease;  
+    cursor: pointer;
+}
+
+.footer-icon-sm:hover {
+    transform: scale(1.4);            
+}
