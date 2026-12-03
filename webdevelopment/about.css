@@ -88,8 +88,11 @@ body {
 h1 {
     color: #C84B31;
     font-size: 36px;
-    font-family: 'Rye', serif;
+    font-family: 'Luckiest Guy', serif; /*custom font from google fonts applied to site*/
     text-align: center;
+     text-shadow: 3px 3px 0px #206DB6;     /*custom styles for all <h1> elements*/
+    text-decoration: underline wavy #206DB6; 
+    text-underline-offset: 8px;
 }
 
 h3 {
