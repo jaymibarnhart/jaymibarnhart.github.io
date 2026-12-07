@@ -1,3 +1,8 @@
+/*
+Name: Jaymi Barnhart
+Date: December 6, 2026
+Course: ISLT 7355
+*/
 @import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Rye&display=swap');
 
@@ -20,7 +25,7 @@ body {
     height: auto;       
     display: block;
 }
-
+/* Navigation bar and dropdown menu styles */
 .navbar ul {
     list-style-type: none;
     background-color: #C84B31;
@@ -244,7 +249,7 @@ p {
         width: max-content;
     }
 }
-
+/* Footer box */
 footer {
     width: 100% !important;
     max-width: 100% !important;
@@ -408,6 +413,7 @@ footer {
         width: max-content;
     }
 }
+/* Footer icon and animation */
 .footer-icon-sm {
     width: 30px !important;
     height: 30px !important;
