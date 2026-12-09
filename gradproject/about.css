@@ -1,0 +1,428 @@
+/*
+Name: Jaymi Barnhart
+Date: December 6, 2026
+Course: ISLT 7355
+*/
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Rye&display=swap');
+
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.site-logo {
+    width: 200px;       
+    height: auto;       
+    display: block;
+}
+/* Navigation bar and dropdown menu styles */
+.navbar ul {
+    list-style-type: none;
+    background-color: #C84B31;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    font-family: 'Bitter', serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background-color: #206DB6;
+}
+
+.navbar li.dropdown {
+    position: relative;
+}
+
+.navbar .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;          
+    left: 0;
+    background-color: #206DB6; 
+    min-width: 180px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;      
+    padding: 0;
+    margin: 0;
+    list-style: none !important;
+}
+
+.navbar .dropdown-menu li {
+    width: 100%;
+}
+
+.navbar .dropdown-menu a {
+    color: #ffffff;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 16px;
+    display: block;
+}
+
+.navbar .dropdown-menu a:hover {
+    background-color: #C84B31;
+}
+
+.navbar li.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+h1 {
+    color: #C84B31;
+    font-size: 36px;
+    font-family: 'Luckiest Guy', serif; /*custom font from google fonts applied to site*/
+    text-align: center;
+     text-shadow: 3px 3px 0px #206DB6;     /*custom styles for all <h1> elements*/
+    text-decoration: underline wavy #206DB6; 
+    text-underline-offset: 8px;
+}
+
+h3 {
+    color: #C84B31;
+    font-size: 24px;
+    font-family: 'Rye', serif;
+    margin-top: 0;
+}
+
+p {
+    color: #206DB6;
+    font-size: 18px;
+    font-family: 'Bitter', serif;
+    line-height: 1.6;
+}
+
+#hero {
+    background: url('image2.webp') no-repeat center / cover;
+    padding: 20px 0;
+    text-align: center;
+    height: auto !important; 
+    color: #C84B31;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-areas: 
+        "photo about"
+        "video edu";
+    gap: 30px;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    align-items: start;
+}
+
+.grid-photo {
+    grid-area: photo;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    border-radius: 8px;
+    justify-self: center;
+}
+
+.grid-about {
+    grid-area: about;
+    text-align: left;
+}
+
+.grid-about h3 {
+    text-align: left;
+}
+
+.grid-about p {
+    text-align: left;
+    margin-bottom: 1em;
+}
+
+.grid-video {
+    grid-area: video;
+    justify-self: center;
+    width: 100%;
+    text-align: center;
+}
+
+.resume-video {
+    width: 100%;
+    max-width: 160px;         
+    height: auto;            
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+    display: block;
+    margin: 0 auto;
+}
+
+.grid-edu {
+    grid-area: edu;
+    text-align: left;
+}
+
+.grid-edu h3 {
+    text-align: left;
+}
+
+.grid-edu ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #206DB6;
+    font-family: 'Bitter', serif;
+}
+
+.resume-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: 2px solid #C84B31;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #C84B31;
+    font-family: 'Rye', serif;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.85); 
+    transition: all 0.2s ease;
+}
+
+.resume-btn:hover {
+    background-color: #C84B31;
+    color: #ffffff;
+}
+
+@media (max-width: 700px) {
+    .grid-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 20px;
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    .grid-photo {
+        max-width: 150px;
+    }
+
+    .grid-about h3, 
+    .grid-edu h3 {
+        text-align: center;
+    }
+
+    .grid-about p {
+        text-align: left;
+    }
+
+    .grid-video {
+        position: relative !important;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .resume-video {
+        max-width: 200px !important;
+    }
+
+    .resume-btn {
+        margin: 20px auto 0 auto !important;
+        display: block !important;
+        width: max-content;
+    }
+}
+/* Footer box */
+footer {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 40px 0 0 0 !important;
+    padding: 0 !important;
+}
+
+.footer-container {
+    position: relative !important;
+    width: 100% !important;
+    padding: 35px 20px !important;
+    text-align: center;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.footer-bg-img {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;   
+    z-index: 1 !important;
+}
+
+.footer-content {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+.footer-content p {
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-family: 'Bitter', serif;
+    font-size: 18px;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    text-align: center !important;
+}
+
+.footer-icon-sm {
+    width: 30px !important;
+    height: 30px !important;
+    vertical-align: middle;
+    margin: 0 4px;
+}
+
+@media print {
+    nav, 
+    .site-logo, 
+    .resume-video, 
+    .resume-btn,
+    .grid-photo,
+    .footer-bg-img {
+        display: none !important;
+    }
+
+    #hero {
+        background: none !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .grid-container {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body, h1, h3, p, ul, li, footer {
+        font-family: 'Bitter', serif !important; 
+        color: #000000 !important;            
+    }
+}
+
+.menu-checkbox,
+.hamburger {
+    display: none;
+}
+
+.hamburger {
+    font-size: 30px;
+    color: #ffffff;
+    background-color: #C84B31;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+@media (max-width: 700px) {
+    .hamburger {
+        display: block;
+    }
+
+    .navbar.mobile-menu > ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu-checkbox:checked ~ .navbar.mobile-menu > ul {
+        display: flex;
+    }
+
+    .navbar.mobile-menu li {
+        width: 100%;
+        float: none;
+    }
+
+    .navbar.mobile-menu a {
+        text-align: left;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .navbar.mobile-menu .dropdown-menu {
+        position: static !important;
+        width: 100% !important;
+        box-shadow: none !important;
+        background-color: #206DB6;
+    }
+
+    .navbar.mobile-menu .dropdown-menu a {
+        padding-left: 35px;
+    }
+
+    .grid-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 20px;
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    .grid-photo {
+        max-width: 150px;
+    }
+
+    .grid-about h3, 
+    .grid-edu h3 {
+        text-align: center;
+    }
+
+    .grid-about p {
+        text-align: left;
+    }
+
+    .grid-video {
+        position: relative !important;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .resume-video {
+        max-width: 200px !important;
+    }
+
+    .resume-btn {
+        margin: 20px auto 0 auto !important;
+        display: block !important;
+        width: max-content;
+    }
+}
+/* Footer icon and animation */
+.footer-icon-sm {
+    width: 30px !important;
+    height: 30px !important;
+    vertical-align: middle;
+    margin: 0 4px;
+    transition: transform 0.3s ease;  
+    cursor: pointer;
+}
+
+.footer-icon-sm:hover {
+    transform: scale(1.4);            
+}
